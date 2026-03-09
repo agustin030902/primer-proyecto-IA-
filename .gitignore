@@ -10,6 +10,7 @@ __pycache__/
 .DS_Store
 
 # Archivos auxiliares locales (no requeridos para la entrega final)
+*.ipynb
 hex_game.ipynb
 test_game.py
 HexBoard.py
