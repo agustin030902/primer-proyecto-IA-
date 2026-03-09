@@ -1,0 +1,20 @@
+# Entrega final (según orientación):
+# Mantener foco en solution.py + documentación de estrategia.
+
+# Python cache/build
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Sistema
+.DS_Store
+
+# Archivos auxiliares locales (no requeridos para la entrega final)
+hex_game.ipynb
+test_game.py
+HexBoard.py
+player.py
+board.py
+orientacion.pdf
+orientacion_page.png
+Orientaci*del primer proyecto de IA.pdf
